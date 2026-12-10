@@ -68,12 +68,16 @@ jobs:
           YOUTUBE_PRIVACY_STATUS: ${{ vars.YOUTUBE_PRIVACY_STATUS || 'public' }}
         run: npm run yt:upload
 
-      - name: Commit updated manifest progress
+      - name: Commit updated manifest and dedup ledger
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add schedule/year-1-manifest.json
+          git add schedule/year-1-manifest.json schedule/uploaded-ledger.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore(schedule): mark rendered/uploaded Short(s) [run #${{ github.run_number }}]"
-            git push
+            git commit -m "chore(schedule): record rendered/uploaded Short(s) [run #${{ github.run_number }}]"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push origin main && break
+              sleep 3
+            done
           fi

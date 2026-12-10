@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
 
 const CLIENT_ID = process.env.YOUTUBE_CLIENT_ID;
 const CLIENT_SECRET = process.env.YOUTUBE_CLIENT_SECRET;
@@ -7,7 +8,9 @@ const REFRESH_TOKEN = process.env.YOUTUBE_REFRESH_TOKEN;
 const PRIVACY_STATUS = process.env.YOUTUBE_PRIVACY_STATUS || "public";
 
 const outRoot = path.resolve(process.cwd(), "out");
+const batchFile = path.join(outRoot, ".rendered-batch.json");
 const manifestPath = path.resolve(process.cwd(), "schedule/year-1-manifest.json");
+const ledgerPath = path.resolve(process.cwd(), "schedule/uploaded-ledger.json");
 
 if (!CLIENT_ID || !CLIENT_SECRET || !REFRESH_TOKEN) {
   console.log(
@@ -15,6 +18,23 @@ if (!CLIENT_ID || !CLIENT_SECRET || !REFRESH_TOKEN) {
   );
   console.log("  Follow YOUTUBE_SETUP.md to connect vjkidstv.official@gmail.com.");
   process.exit(0);
+}
+
+function loadLedger() {
+  if (!fs.existsSync(ledgerPath)) {
+    return { byEpisodeId: {}, byTitle: {}, byFileSha256: {} };
+  }
+  const parsed = JSON.parse(fs.readFileSync(ledgerPath, "utf-8"));
+  return {
+    byEpisodeId: parsed.byEpisodeId || {},
+    byTitle: parsed.byTitle || {},
+    byFileSha256: parsed.byFileSha256 || {},
+  };
+}
+
+function saveLedger(ledger) {
+  fs.mkdirSync(path.dirname(ledgerPath), { recursive: true });
+  fs.writeFileSync(ledgerPath, JSON.stringify(ledger, null, 2));
 }
 
 function findMp4Files(dir) {
@@ -29,6 +49,13 @@ function findMp4Files(dir) {
     }
   }
   return results.sort();
+}
+
+function normalizeTitle(baseTitle) {
+  const withShorts = baseTitle.includes("#Shorts")
+    ? baseTitle
+    : `${baseTitle} #Shorts`;
+  return withShorts.slice(0, 100);
 }
 
 async function getAccessToken() {
@@ -52,14 +79,7 @@ async function getAccessToken() {
   return data.access_token;
 }
 
-async function uploadShort(accessToken, mp4Path, meta) {
-  const videoBuffer = fs.readFileSync(mp4Path);
-  const baseTitle = meta.title || path.basename(mp4Path, ".mp4");
-  const titleWithShorts = baseTitle.includes("#Shorts")
-    ? baseTitle
-    : `${baseTitle} #Shorts`;
-  const title = titleWithShorts.slice(0, 100);
-
+async function uploadShort(accessToken, videoBuffer, title, meta) {
   const description =
     meta.description ||
     `${title}\n\n#Shorts #KidsShorts #CuteAnimals #KidsAnimation`;
@@ -135,17 +155,24 @@ async function uploadShort(accessToken, mp4Path, meta) {
 }
 
 async function main() {
-  const mp4Files = findMp4Files(outRoot);
+  // Prefer exact batch rendered in this run to avoid uploading stale files in out/
+  const mp4Files = fs.existsSync(batchFile)
+    ? JSON.parse(fs.readFileSync(batchFile, "utf-8")).filter((p) =>
+        fs.existsSync(p)
+      )
+    : findMp4Files(outRoot);
+
   if (mp4Files.length === 0) {
-    console.log("No rendered MP4 files found in out/. Nothing to upload.");
+    console.log("No new rendered MP4 files to upload.");
     return;
   }
 
   const manifest = fs.existsSync(manifestPath)
     ? JSON.parse(fs.readFileSync(manifestPath, "utf-8"))
     : null;
+  const ledger = loadLedger();
 
-  const accessToken = await getAccessToken();
+  let accessToken = null;
 
   for (const mp4Path of mp4Files) {
     const metaPath = mp4Path.replace(/\.mp4$/, ".meta.json");
@@ -153,27 +180,72 @@ async function main() {
       ? JSON.parse(fs.readFileSync(metaPath, "utf-8"))
       : { id: path.basename(mp4Path, ".mp4") };
 
-    // Skip if already uploaded in manifest
-    const manifestEntry = manifest?.find((e) => e.id === meta.id);
+    const episodeId = meta.id || path.basename(mp4Path, ".mp4");
+    const title = normalizeTitle(meta.title || episodeId);
+    const titleKey = title.trim().toLowerCase();
+    const videoBuffer = fs.readFileSync(mp4Path);
+    const fileSha256 = crypto
+      .createHash("sha256")
+      .update(videoBuffer)
+      .digest("hex");
+
+    // 4-Layer Duplicate Guard
+    const manifestEntry = manifest?.find((e) => e.id === episodeId);
     if (manifestEntry?.youtubeVideoId) {
       console.log(
-        `⏭ Already uploaded ${meta.id}: ${manifestEntry.youtubeUrl}`
+        `⏭ [DEDUP:manifest] Skipping ${episodeId} (already uploaded: ${manifestEntry.youtubeUrl})`
+      );
+      continue;
+    }
+    if (ledger.byEpisodeId[episodeId]) {
+      console.log(
+        `⏭ [DEDUP:ledger-id] Skipping ${episodeId} (already uploaded: ${ledger.byEpisodeId[episodeId].url})`
+      );
+      continue;
+    }
+    if (ledger.byTitle[titleKey]) {
+      console.log(
+        `⏭ [DEDUP:ledger-title] Skipping ${episodeId} (duplicate title of ${ledger.byTitle[titleKey]})`
+      );
+      continue;
+    }
+    if (ledger.byFileSha256[fileSha256]) {
+      console.log(
+        `⏭ [DEDUP:file-sha256] Skipping ${episodeId} (identical MP4 bytes to ${ledger.byFileSha256[fileSha256]})`
       );
       continue;
     }
 
-    console.log(
-      `⬆ Uploading ${meta.id} (${path.relative(process.cwd(), mp4Path)}) to YouTube (${PRIVACY_STATUS})...`
-    );
-    const result = await uploadShort(accessToken, mp4Path, meta);
-    console.log(`✔ Uploaded ${meta.id} -> ${result.url}`);
+    if (!accessToken) {
+      accessToken = await getAccessToken();
+    }
 
+    console.log(
+      `⬆ Uploading ${episodeId} (${path.relative(process.cwd(), mp4Path)}) to YouTube (${PRIVACY_STATUS})...`
+    );
+    const result = await uploadShort(accessToken, videoBuffer, title, meta);
+    const uploadedAt = new Date().toISOString();
+    console.log(`✔ Uploaded ${episodeId} -> ${result.url}`);
+
+    // Immediately record in BOTH manifest and append-only dedup ledger
     if (manifestEntry) {
       manifestEntry.youtubeVideoId = result.videoId;
       manifestEntry.youtubeUrl = result.url;
-      manifestEntry.uploadedAt = new Date().toISOString();
+      manifestEntry.fileSha256 = fileSha256;
+      manifestEntry.uploadedAt = uploadedAt;
       fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
     }
+
+    ledger.byEpisodeId[episodeId] = {
+      videoId: result.videoId,
+      url: result.url,
+      title,
+      fileSha256,
+      uploadedAt,
+    };
+    ledger.byTitle[titleKey] = episodeId;
+    ledger.byFileSha256[fileSha256] = episodeId;
+    saveLedger(ledger);
   }
 }
 
