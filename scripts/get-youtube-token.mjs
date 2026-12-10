@@ -1,14 +1,28 @@
+import fs from "node:fs";
+import path from "node:path";
 import http from "node:http";
 import { URL } from "node:url";
 
-const CLIENT_ID = process.env.YOUTUBE_CLIENT_ID;
-const CLIENT_SECRET = process.env.YOUTUBE_CLIENT_SECRET;
+let CLIENT_ID = process.env.YOUTUBE_CLIENT_ID;
+let CLIENT_SECRET = process.env.YOUTUBE_CLIENT_SECRET;
 const PORT = 53682;
 const REDIRECT_URI = `http://localhost:${PORT}/oauth2callback`;
 
+// Auto-load from local credentials JSON if env vars are not provided
+const defaultCredFile = path.resolve(
+  process.cwd(),
+  "vj_kids_tv_yt_client_credentials.json"
+);
+if ((!CLIENT_ID || !CLIENT_SECRET) && fs.existsSync(defaultCredFile)) {
+  const raw = JSON.parse(fs.readFileSync(defaultCredFile, "utf-8"));
+  const block = raw.web || raw.installed || raw;
+  CLIENT_ID = CLIENT_ID || block.client_id;
+  CLIENT_SECRET = CLIENT_SECRET || block.client_secret;
+}
+
 if (!CLIENT_ID || !CLIENT_SECRET) {
   console.error(
-    "Set YOUTUBE_CLIENT_ID and YOUTUBE_CLIENT_SECRET env vars first, then run:\n" +
+    "Missing credentials. Place vj_kids_tv_yt_client_credentials.json in the project root, or run:\n" +
       "  YOUTUBE_CLIENT_ID=... YOUTUBE_CLIENT_SECRET=... npm run yt:auth"
   );
   process.exit(1);
@@ -25,7 +39,9 @@ authUrl.searchParams.set(
 authUrl.searchParams.set("access_type", "offline");
 authUrl.searchParams.set("prompt", "consent");
 
-console.log("\n1. Open this URL in your browser and sign in as vjkidstv.official@gmail.com:\n");
+console.log(
+  "\n1. Open this URL in your browser and sign in as vjkidstv.official@gmail.com:\n"
+);
 console.log(authUrl.toString());
 console.log(`\n2. Waiting for Google OAuth callback on ${REDIRECT_URI}...\n`);
 
@@ -67,7 +83,9 @@ const server = http.createServer(async (req, res) => {
       "<h2>Success!</h2><p>You can close this tab and copy your YOUTUBE_REFRESH_TOKEN from the terminal.</p>"
     );
 
-    console.log("✔ Success! Add these 3 secrets to GitHub (Settings -> Secrets and variables -> Actions):\n");
+    console.log(
+      "✔ Success! Add these 3 secrets to GitHub (Settings -> Secrets and variables -> Actions):\n"
+    );
     console.log(`YOUTUBE_CLIENT_ID=${CLIENT_ID}`);
     console.log(`YOUTUBE_CLIENT_SECRET=${CLIENT_SECRET}`);
     console.log(`YOUTUBE_REFRESH_TOKEN=${data.refresh_token}\n`);
