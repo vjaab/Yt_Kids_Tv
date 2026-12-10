@@ -12,6 +12,11 @@ on:
         required: false
         default: "1"
         type: string
+      upload_to_youtube:
+        description: "Upload rendered MP4(s) to YouTube channel"
+        required: false
+        default: true
+        type: boolean
 
 permissions:
   contents: write
@@ -54,12 +59,21 @@ jobs:
           path: out/
           retention-days: 30
 
+      - name: Upload rendered Short(s) to YouTube (vjkidstv.official@gmail.com)
+        if: ${{ github.event_name == 'schedule' || github.event.inputs.upload_to_youtube == 'true' }}
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_PRIVACY_STATUS: ${{ vars.YOUTUBE_PRIVACY_STATUS || 'public' }}
+        run: npm run yt:upload
+
       - name: Commit updated manifest progress
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add schedule/year-1-manifest.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore(schedule): mark rendered Short(s) [run #${{ github.run_number }}]"
+            git commit -m "chore(schedule): mark rendered/uploaded Short(s) [run #${{ github.run_number }}]"
             git push
           fi

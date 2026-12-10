@@ -13,6 +13,8 @@
     "render:day": "node scripts/render-schedule.mjs day",
     "render:range": "node scripts/render-schedule.mjs range",
     "render:next": "node scripts/render-schedule.mjs next",
+    "yt:auth": "node scripts/get-youtube-token.mjs",
+    "yt:upload": "node scripts/upload-youtube.mjs",
     "still:ep01": "npx remotion still Ep01CookieReach out/ep01-preview.png --frame=90"
   },
   "dependencies": {
