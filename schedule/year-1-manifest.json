@@ -51,7 +51,11 @@
     "bgm": "bgm-loop",
     "targetProp": "cookieJar",
     "seed": 113,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-002/Y1D002AM.mp4",
+    "youtubeVideoId": "ySSn8XdzmpU",
+    "youtubeUrl": "https://youtube.com/shorts/ySSn8XdzmpU",
+    "uploadedAt": "2026-12-10T21:47:00.708Z"
   },
   {
     "id": "Y1D002PM",
