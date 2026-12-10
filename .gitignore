@@ -3,5 +3,7 @@ out/
 public/sfx/
 .DS_Store
 *.log
+.env
+.env.*
 *credentials*.json
 *client_secret*.json
