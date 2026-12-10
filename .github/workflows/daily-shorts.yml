@@ -1,0 +1,65 @@
+name: Daily Kids Shorts Generator (2x/Day)
+
+on:
+  schedule:
+    # Twice daily: 02:00 UTC (Morning slot) and 14:00 UTC (Evening slot)
+    - cron: "0 2 * * *"
+    - cron: "0 14 * * *"
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "Number of pending Shorts to render in this run"
+        required: false
+        default: "1"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-kids-shorts
+  cancel-in-progress: false
+
+jobs:
+  render-short:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Cache Remotion Chrome Headless Shell
+        uses: actions/cache@v4
+        with:
+          path: node_modules/.remotion
+          key: ${{ runner.os }}-remotion-${{ hashFiles('package-lock.json') }}
+
+      - name: Render next scheduled Short(s)
+        env:
+          RENDER_COUNT: ${{ github.event.inputs.count || '1' }}
+        run: npm run render:next -- "$RENDER_COUNT"
+
+      - name: Upload rendered MP4 and metadata artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: kids-shorts-${{ github.run_number }}
+          path: out/
+          retention-days: 30
+
+      - name: Commit updated manifest progress
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add schedule/year-1-manifest.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(schedule): mark rendered Short(s) [run #${{ github.run_number }}]"
+            git push
+          fi

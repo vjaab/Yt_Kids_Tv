@@ -1,0 +1,116 @@
+{
+  "id": "Ep02AppleTower",
+  "title": "Mochi & Pipo: The Apple Tower",
+  "theme": "meadow",
+  "durationInFrames": 540,
+  "fps": 30,
+  "bgmVolume": 0.3,
+  "actors": [
+    {
+      "id": "mochi",
+      "character": "mochi",
+      "keyframes": [
+        { "frame": 0, "x": 220, "y": 1580, "expression": "happy", "lookX": 8 },
+        { "frame": 35, "x": 340, "y": 1580, "walk": true, "expression": "excited", "rightArm": 110, "lookX": 8 },
+        { "frame": 110, "x": 340, "y": 1580, "expression": "happy", "rightArm": 80, "lookX": 8 },
+        { "frame": 155, "x": 310, "y": 1580, "rotation": -18, "scaleX": 1.2, "scaleY": 0.82, "expression": "surprised", "leftArm": -130, "rightArm": 130 },
+        { "frame": 190, "x": 330, "y": 1580, "rotation": 0, "expression": "dizzy", "dizzy": true },
+        { "frame": 235, "x": 360, "y": 1580, "expression": "strain", "wobbleAmp": 14, "leftArm": -100, "rightArm": 100, "sweatDrop": true },
+        { "frame": 295, "x": 360, "y": 1580, "expression": "surprised", "wobbleAmp": 22, "sweatDrop": true },
+        { "frame": 330, "x": 280, "y": 1580, "rotation": -25, "scaleX": 1.26, "scaleY": 0.76, "expression": "dizzy", "dizzy": true },
+        { "frame": 370, "x": 340, "y": 1580, "rotation": 0, "expression": "excited", "lightbulb": true, "leftArm": -120, "rightArm": 120 },
+        { "frame": 420, "x": 365, "y": 1580, "walk": true, "expression": "happy", "rightArm": 120, "lookX": 8, "lookY": -8 },
+        { "frame": 465, "x": 365, "y": 1580, "jumpArc": 140, "expression": "excited", "leftArm": -145, "rightArm": 145 },
+        { "frame": 505, "x": 365, "y": 1580, "expression": "wink", "leftArm": -145, "rightArm": 40, "lookX": 0 },
+        { "frame": 540, "x": 365, "y": 1580, "expression": "happy", "leftArm": -125, "rightArm": 40 }
+      ]
+    },
+    {
+      "id": "pipo",
+      "character": "pipo",
+      "keyframes": [
+        { "frame": 0, "x": 880, "y": 1580, "expression": "excited", "lookX": -8 },
+        { "frame": 40, "x": 760, "y": 1580, "walk": true, "expression": "excited", "leftArm": -110, "lookX": -8 },
+        { "frame": 115, "x": 760, "y": 1580, "scaleX": 1.25, "scaleY": 0.75, "expression": "strain", "lookX": -8 },
+        { "frame": 145, "x": 570, "y": 1580, "jumpArc": 300, "rotation": -16, "expression": "excited", "leftArm": -140, "rightArm": 140 },
+        { "frame": 165, "x": 730, "y": 1580, "rotation": 22, "scaleX": 1.28, "scaleY": 0.75, "expression": "dizzy", "dizzy": true },
+        { "frame": 215, "x": 740, "y": 1580, "rotation": 0, "expression": "curious", "lookX": -8 },
+        { "frame": 295, "x": 740, "y": 1580, "expression": "surprised", "leftArm": -120, "rightArm": 120, "lookX": -8 },
+        { "frame": 330, "x": 800, "y": 1580, "rotation": 24, "scaleX": 1.24, "scaleY": 0.78, "expression": "dizzy", "dizzy": true },
+        { "frame": 375, "x": 730, "y": 1580, "rotation": 0, "expression": "happy", "heldItem": "apple", "lookX": -8 },
+        { "frame": 430, "x": 695, "y": 1580, "jumpArc": 190, "expression": "excited", "leftArm": -135, "rightArm": 120, "heldItem": "none", "lookX": -8, "lookY": -10 },
+        { "frame": 470, "x": 725, "y": 1580, "jumpArc": 140, "expression": "excited", "leftArm": -145, "rightArm": 145 },
+        { "frame": 510, "x": 725, "y": 1580, "expression": "wink", "leftArm": -40, "rightArm": 145, "lookX": 0 },
+        { "frame": 540, "x": 725, "y": 1580, "expression": "happy", "leftArm": -40, "rightArm": 130 }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "id": "apple1",
+      "type": "apple",
+      "layer": "front",
+      "keyframes": [
+        { "frame": 0, "x": 540, "y": 1532, "rotation": 0 },
+        { "frame": 145, "x": 540, "y": 1532, "rotation": 0 },
+        { "frame": 168, "x": 450, "y": 1532, "rotation": -120 },
+        { "frame": 220, "x": 540, "y": 1532, "rotation": 0 },
+        { "frame": 315, "x": 540, "y": 1532, "rotation": 0 },
+        { "frame": 340, "x": 480, "y": 1532, "rotation": -90 },
+        { "frame": 395, "x": 540, "y": 1532, "rotation": 0 },
+        { "frame": 540, "x": 540, "y": 1532, "rotation": 0 }
+      ]
+    },
+    {
+      "id": "apple2",
+      "type": "apple",
+      "layer": "front",
+      "keyframes": [
+        { "frame": 0, "x": 430, "y": 1532, "rotation": 0 },
+        { "frame": 75, "x": 540, "y": 1442, "rotation": 0 },
+        { "frame": 145, "x": 540, "y": 1442, "rotation": 0 },
+        { "frame": 172, "x": 635, "y": 1532, "rotation": 220 },
+        { "frame": 245, "x": 540, "y": 1442, "rotation": 0 },
+        { "frame": 295, "x": 556, "y": 1444, "rotation": 22 },
+        { "frame": 335, "x": 670, "y": 1532, "rotation": 260 },
+        { "frame": 415, "x": 540, "y": 1442, "rotation": 0 },
+        { "frame": 540, "x": 540, "y": 1442, "rotation": 0 }
+      ]
+    },
+    {
+      "id": "apple3",
+      "type": "apple",
+      "layer": "front",
+      "keyframes": [
+        { "frame": 0, "x": 650, "y": 1532, "rotation": 0 },
+        { "frame": 145, "x": 650, "y": 1532, "rotation": 0 },
+        { "frame": 175, "x": 850, "y": 1532, "rotation": 300 },
+        { "frame": 270, "x": 545, "y": 1352, "rotation": -14 },
+        { "frame": 300, "x": 578, "y": 1362, "rotation": 35 },
+        { "frame": 340, "x": 880, "y": 1532, "rotation": 420 },
+        { "frame": 375, "x": 730, "y": 1460, "visible": false },
+        { "frame": 425, "x": 540, "y": 1352, "rotation": 0, "visible": true },
+        { "frame": 540, "x": 540, "y": 1352, "rotation": 0, "visible": true }
+      ]
+    }
+  ],
+  "sfx": [
+    { "frame": 35, "sound": "gasp", "volume": 0.8 },
+    { "frame": 75, "sound": "pop", "volume": 0.85 },
+    { "frame": 120, "sound": "boing", "volume": 0.85 },
+    { "frame": 150, "sound": "bonk", "volume": 0.95 },
+    { "frame": 245, "sound": "pop", "volume": 0.85 },
+    { "frame": 265, "sound": "wobble", "volume": 0.85, "durationInFrames": 42 },
+    { "frame": 318, "sound": "slide-down", "volume": 0.8 },
+    { "frame": 330, "sound": "bonk", "volume": 0.95 },
+    { "frame": 370, "sound": "pop", "volume": 0.9 },
+    { "frame": 418, "sound": "boing", "volume": 0.8 },
+    { "frame": 445, "sound": "tada", "volume": 0.95, "durationInFrames": 45 }
+  ],
+  "fx": [
+    { "frame": 152, "type": "dust", "x": 540, "y": 1580, "durationInFrames": 28 },
+    { "frame": 330, "type": "dust", "x": 540, "y": 1580, "durationInFrames": 28 },
+    { "frame": 448, "type": "confetti", "x": 540, "y": 1220, "durationInFrames": 42 },
+    { "frame": 485, "type": "hearts", "x": 540, "y": 1260, "durationInFrames": 48 }
+  ]
+}

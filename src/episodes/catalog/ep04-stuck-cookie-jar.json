@@ -1,0 +1,91 @@
+{
+  "id": "Ep04StuckJar",
+  "title": "Mochi & Pipo: The Stuck Cookie Jar",
+  "theme": "kitchen",
+  "durationInFrames": 540,
+  "fps": 30,
+  "bgmVolume": 0.3,
+  "actors": [
+    {
+      "id": "mochi",
+      "character": "mochi",
+      "keyframes": [
+        { "frame": 0, "x": 260, "y": 1580, "expression": "excited", "lookX": 8 },
+        { "frame": 38, "x": 410, "y": 1580, "walk": true, "expression": "excited", "rightArm": 115, "lookX": 8 },
+        { "frame": 65, "x": 430, "y": 1580, "scaleX": 0.92, "scaleY": 1.08, "rotation": -14, "expression": "strain", "wobbleAmp": 8, "rightArm": 130, "sweatDrop": true },
+        { "frame": 105, "x": 405, "y": 1580, "rotation": -22, "expression": "strain", "wobbleAmp": 10, "rightArm": 135, "sweatDrop": true },
+        { "frame": 130, "x": 210, "y": 1580, "jumpArc": 150, "rotation": -45, "scaleX": 1.28, "scaleY": 0.74, "expression": "dizzy", "dizzy": true },
+        { "frame": 185, "x": 280, "y": 1580, "rotation": 0, "expression": "curious", "lookX": 8 },
+        { "frame": 325, "x": 280, "y": 1580, "expression": "surprised", "lookX": 8 },
+        { "frame": 355, "x": 300, "y": 1580, "expression": "excited", "lightbulb": true, "leftArm": -120, "rightArm": 120 },
+        { "frame": 395, "x": 415, "y": 1580, "walk": true, "expression": "strain", "rightArm": 132, "wobbleAmp": 8, "sweatDrop": true },
+        { "frame": 438, "x": 385, "y": 1580, "rotation": -16, "expression": "strain", "rightArm": 138, "wobbleAmp": 10, "sweatDrop": true },
+        { "frame": 456, "x": 340, "y": 1580, "jumpArc": 120, "rotation": 0, "expression": "excited", "leftArm": -145, "rightArm": 145, "heldItem": "cookie" },
+        { "frame": 495, "x": 340, "y": 1580, "expression": "munching", "leftArm": -60, "rightArm": 60, "heldItem": "cookie" },
+        { "frame": 540, "x": 340, "y": 1580, "expression": "wink", "leftArm": -140, "rightArm": 60, "heldItem": "cookie" }
+      ]
+    },
+    {
+      "id": "pipo",
+      "character": "pipo",
+      "keyframes": [
+        { "frame": 0, "x": 830, "y": 1580, "expression": "happy", "lookX": -8 },
+        { "frame": 165, "x": 800, "y": 1580, "expression": "surprised", "lookX": -8 },
+        { "frame": 200, "x": 740, "y": 1580, "walk": true, "expression": "excited", "leftArm": -115, "lookX": -8 },
+        { "frame": 240, "x": 540, "y": 1350, "jumpArc": 260, "expression": "excited", "leftArm": -140, "rightArm": 140 },
+        { "frame": 270, "x": 540, "y": 1350, "scaleX": 1.26, "scaleY": 0.74, "expression": "strain", "wobbleAmp": 14 },
+        { "frame": 310, "x": 820, "y": 1580, "jumpArc": 240, "rotation": 30, "expression": "surprised" },
+        { "frame": 330, "x": 820, "y": 1580, "rotation": 24, "scaleX": 1.28, "scaleY": 0.74, "expression": "dizzy", "dizzy": true },
+        { "frame": 370, "x": 760, "y": 1580, "rotation": 0, "expression": "excited", "lookX": -8 },
+        { "frame": 395, "x": 665, "y": 1580, "walk": true, "expression": "strain", "leftArm": -132, "wobbleAmp": 8, "sweatDrop": true },
+        { "frame": 438, "x": 695, "y": 1580, "rotation": 16, "expression": "strain", "leftArm": -138, "wobbleAmp": 10, "sweatDrop": true },
+        { "frame": 456, "x": 740, "y": 1580, "jumpArc": 120, "rotation": 0, "expression": "excited", "leftArm": -145, "rightArm": 145, "heldItem": "cookie" },
+        { "frame": 495, "x": 740, "y": 1580, "expression": "munching", "leftArm": -60, "rightArm": 60, "heldItem": "cookie" },
+        { "frame": 540, "x": 740, "y": 1580, "expression": "wink", "leftArm": -60, "rightArm": 140, "heldItem": "cookie" }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "id": "jar",
+      "type": "cookieJar",
+      "layer": "back",
+      "keyframes": [
+        { "frame": 0, "x": 540, "y": 1580, "scale": 1.15 },
+        { "frame": 540, "x": 540, "y": 1580, "scale": 1.15 }
+      ]
+    },
+    {
+      "id": "lid",
+      "type": "jarLid",
+      "layer": "front",
+      "keyframes": [
+        { "frame": 0, "x": 540, "y": 1344, "rotation": 0, "scale": 1.15 },
+        { "frame": 438, "x": 540, "y": 1344, "rotation": 0, "scale": 1.15 },
+        { "frame": 465, "x": 540, "y": 820, "rotation": 220, "scale": 1.15 },
+        { "frame": 500, "x": 540, "y": -140, "rotation": 540, "scale": 1.15 },
+        { "frame": 540, "x": 540, "y": -140, "rotation": 540, "scale": 1.15 }
+      ]
+    }
+  ],
+  "sfx": [
+    { "frame": 30, "sound": "gasp", "volume": 0.85 },
+    { "frame": 70, "sound": "wobble", "volume": 0.75, "durationInFrames": 36 },
+    { "frame": 115, "sound": "slide-down", "volume": 0.75 },
+    { "frame": 130, "sound": "bonk", "volume": 0.95 },
+    { "frame": 215, "sound": "boing", "volume": 0.85 },
+    { "frame": 275, "sound": "boing", "volume": 0.95 },
+    { "frame": 322, "sound": "bonk", "volume": 0.95 },
+    { "frame": 355, "sound": "pop", "volume": 0.9 },
+    { "frame": 400, "sound": "wobble", "volume": 0.8, "durationInFrames": 38 },
+    { "frame": 442, "sound": "pop", "volume": 1.0 },
+    { "frame": 448, "sound": "tada", "volume": 0.95, "durationInFrames": 45 },
+    { "frame": 492, "sound": "munch", "volume": 0.95, "durationInFrames": 35 }
+  ],
+  "fx": [
+    { "frame": 130, "type": "dust", "x": 210, "y": 1580, "durationInFrames": 28 },
+    { "frame": 326, "type": "dust", "x": 820, "y": 1580, "durationInFrames": 28 },
+    { "frame": 444, "type": "confetti", "x": 540, "y": 1240, "durationInFrames": 42 },
+    { "frame": 488, "type": "hearts", "x": 540, "y": 1260, "durationInFrames": 48 }
+  ]
+}
