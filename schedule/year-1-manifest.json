@@ -96,7 +96,12 @@
     "bgm": "bgm-playful",
     "targetProp": "giftBox",
     "seed": 178,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-003/Y1D003AM.mp4",
+    "youtubeVideoId": "KMzB_MPHZsQ",
+    "youtubeUrl": "https://youtube.com/shorts/KMzB_MPHZsQ",
+    "fileSha256": "8162c528d6489ba4e0eb4cc273b040c39295cac5d096a7eb8d7743912077f5da",
+    "uploadedAt": "2026-12-12T06:53:28.607Z"
   },
   {
     "id": "Y1D003PM",

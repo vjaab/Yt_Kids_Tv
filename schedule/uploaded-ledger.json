@@ -12,13 +12,22 @@
       "title": "Boba Puppy & Lulu Bunny vs Surprise Gift! 🐾✨ #002PM #Shorts",
       "fileSha256": "a8ee7a0b25cfd7f7843cf95a5349b091cd73de34671b40d1b50311d6021ae5a9",
       "uploadedAt": "2026-12-11T17:14:26.075Z"
+    },
+    "Y1D003AM": {
+      "videoId": "KMzB_MPHZsQ",
+      "url": "https://youtube.com/shorts/KMzB_MPHZsQ",
+      "title": "Pipo Penguin & Boba Puppy vs Surprise Gift! 🐾✨ #003AM #Shorts",
+      "fileSha256": "8162c528d6489ba4e0eb4cc273b040c39295cac5d096a7eb8d7743912077f5da",
+      "uploadedAt": "2026-12-12T06:53:28.607Z"
     }
   },
   "byTitle": {
     "mochi panda & lulu bunny vs stuck cookie jar! 🐾✨ #002am #shorts": "Y1D002AM",
-    "boba puppy & lulu bunny vs surprise gift! 🐾✨ #002pm #shorts": "Y1D002PM"
+    "boba puppy & lulu bunny vs surprise gift! 🐾✨ #002pm #shorts": "Y1D002PM",
+    "pipo penguin & boba puppy vs surprise gift! 🐾✨ #003am #shorts": "Y1D003AM"
   },
   "byFileSha256": {
-    "a8ee7a0b25cfd7f7843cf95a5349b091cd73de34671b40d1b50311d6021ae5a9": "Y1D002PM"
+    "a8ee7a0b25cfd7f7843cf95a5349b091cd73de34671b40d1b50311d6021ae5a9": "Y1D002PM",
+    "8162c528d6489ba4e0eb4cc273b040c39295cac5d096a7eb8d7743912077f5da": "Y1D003AM"
   }
 }
