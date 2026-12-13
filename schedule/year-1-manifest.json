@@ -141,7 +141,12 @@
     "bgm": "bgm-happy",
     "targetProp": "giftBox",
     "seed": 243,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-004/Y1D004AM.mp4",
+    "youtubeVideoId": "ZK9lTh_ZAhs",
+    "youtubeUrl": "https://youtube.com/shorts/ZK9lTh_ZAhs",
+    "fileSha256": "1e66f7d83bedebe8dba75ae0d0b9ad11a270bda510e2d10e65947263a67c6149",
+    "uploadedAt": "2026-12-13T05:28:40.230Z"
   },
   {
     "id": "Y1D004PM",
