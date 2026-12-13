@@ -163,7 +163,12 @@
     "bgm": "bgm-loop",
     "targetProp": "cookie",
     "seed": 260,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-004/Y1D004PM.mp4",
+    "youtubeVideoId": "ZLeY0AsnbKs",
+    "youtubeUrl": "https://youtube.com/shorts/ZLeY0AsnbKs",
+    "fileSha256": "300177589479ccdd3d6d4e7c010568605fc6642fb2903c67980510fbfc061390",
+    "uploadedAt": "2026-12-13T15:07:00.844Z"
   },
   {
     "id": "Y1D005AM",
