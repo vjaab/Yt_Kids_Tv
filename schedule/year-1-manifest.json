@@ -208,7 +208,12 @@
     "bgm": "bgm-lullaby",
     "targetProp": "balloon",
     "seed": 325,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-005/Y1D005PM.mp4",
+    "youtubeVideoId": "Fm7dDpn8euw",
+    "youtubeUrl": "https://youtube.com/shorts/Fm7dDpn8euw",
+    "fileSha256": "fb6065fbf6406fd868afd12056689bb9df708b31216b342923c4a470acbd3c03",
+    "uploadedAt": "2026-12-14T16:27:57.000Z"
   },
   {
     "id": "Y1D006AM",
