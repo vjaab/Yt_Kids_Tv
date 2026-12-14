@@ -186,7 +186,12 @@
     "bgm": "bgm-loop",
     "targetProp": "butterfly",
     "seed": 308,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-005/Y1D005AM.mp4",
+    "youtubeVideoId": "9Z2bcV_CrpA",
+    "youtubeUrl": "https://youtube.com/shorts/9Z2bcV_CrpA",
+    "fileSha256": "d99da4b806755bad22879fb0069141bb039b45c0a4c2ebee7136c19f52ac2060",
+    "uploadedAt": "2026-12-14T04:45:50.426Z"
   },
   {
     "id": "Y1D005PM",

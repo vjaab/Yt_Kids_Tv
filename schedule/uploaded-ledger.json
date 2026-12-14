@@ -40,6 +40,13 @@
       "title": "Mochi Panda vs Giant Cookie! 🐾✨ #004PM #Shorts",
       "fileSha256": "300177589479ccdd3d6d4e7c010568605fc6642fb2903c67980510fbfc061390",
       "uploadedAt": "2026-12-13T15:07:00.844Z"
+    },
+    "Y1D005AM": {
+      "videoId": "9Z2bcV_CrpA",
+      "url": "https://youtube.com/shorts/9Z2bcV_CrpA",
+      "title": "Boba Puppy & Lulu Bunny vs Cheeky Butterfly! 🐾✨ #005AM #Shorts",
+      "fileSha256": "d99da4b806755bad22879fb0069141bb039b45c0a4c2ebee7136c19f52ac2060",
+      "uploadedAt": "2026-12-14T04:45:50.426Z"
     }
   },
   "byTitle": {
@@ -48,13 +55,15 @@
     "pipo penguin & boba puppy vs surprise gift! 🐾✨ #003am #shorts": "Y1D003AM",
     "mochi panda & pipo penguin vs stuck cookie jar! 🐾✨ #003pm #shorts": "Y1D003PM",
     "lulu bunny vs surprise gift! 🐾✨ #004am #shorts": "Y1D004AM",
-    "mochi panda vs giant cookie! 🐾✨ #004pm #shorts": "Y1D004PM"
+    "mochi panda vs giant cookie! 🐾✨ #004pm #shorts": "Y1D004PM",
+    "boba puppy & lulu bunny vs cheeky butterfly! 🐾✨ #005am #shorts": "Y1D005AM"
   },
   "byFileSha256": {
     "a8ee7a0b25cfd7f7843cf95a5349b091cd73de34671b40d1b50311d6021ae5a9": "Y1D002PM",
     "8162c528d6489ba4e0eb4cc273b040c39295cac5d096a7eb8d7743912077f5da": "Y1D003AM",
     "4711b490576bfbebf5487d55db5bcc2b0026e859fdb202954ed0b6554810d695": "Y1D003PM",
     "1e66f7d83bedebe8dba75ae0d0b9ad11a270bda510e2d10e65947263a67c6149": "Y1D004AM",
-    "300177589479ccdd3d6d4e7c010568605fc6642fb2903c67980510fbfc061390": "Y1D004PM"
+    "300177589479ccdd3d6d4e7c010568605fc6642fb2903c67980510fbfc061390": "Y1D004PM",
+    "d99da4b806755bad22879fb0069141bb039b45c0a4c2ebee7136c19f52ac2060": "Y1D005AM"
   }
 }
