@@ -13,7 +13,10 @@ export type SfxName =
   | "bonk"
   | "wobble"
   | "munch"
-  | "tada";
+  | "tada"
+  | "giggle"
+  | "countdown"
+  | "splash";
 
 export type PropType =
   | "counter"
@@ -94,6 +97,14 @@ export interface FxCue {
   durationInFrames?: number;
 }
 
+export interface CameraKeyframe {
+  frame: number;
+  zoom: number;
+  focusX: number;
+  focusY: number;
+  shakeAmp?: number;
+}
+
 export interface EpisodeConfig {
   id: string;
   title: string;
@@ -102,6 +113,7 @@ export interface EpisodeConfig {
   fps?: number;
   bgmTrack?: BgmTrack;
   bgmVolume?: number;
+  camera?: CameraKeyframe[];
   actors: ActorTrack[];
   props: PropTrack[];
   sfx: SfxCue[];

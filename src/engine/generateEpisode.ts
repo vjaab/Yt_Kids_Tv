@@ -10,7 +10,10 @@ export type GagArchetype =
   | "high-reach"
   | "tower-stack"
   | "chase-catch"
-  | "stuck-open";
+  | "stuck-open"
+  | "mystery-doors"
+  | "color-mix"
+  | "balloon-count";
 
 export interface ManifestEntry {
   id: string;
@@ -50,7 +53,17 @@ export function compileManifestEntry(entry: ManifestEntry): EpisodeConfig {
       durationInFrames: 540,
       fps: 30,
       bgmTrack: entry.bgm,
-      bgmVolume: entry.slot === "PM" ? 0.25 : 0.32,
+      bgmVolume: entry.slot === "PM" ? 0.3 : 0.36,
+      camera: [
+        { frame: 0, zoom: 1.48, focusX: 520, focusY: 1220 },
+        { frame: 45, zoom: 1.24, focusX: 560, focusY: 1240 },
+        { frame: 136, zoom: 1.38, focusX: 520, focusY: 1360, shakeAmp: 22 },
+        { frame: 175, zoom: 1.24, focusX: 540, focusY: 1260 },
+        { frame: 346, zoom: 1.38, focusX: 520, focusY: 1360, shakeAmp: 22 },
+        { frame: 385, zoom: 1.22, focusX: 550, focusY: 1240 },
+        { frame: 465, zoom: 1.44, focusX: 550, focusY: 1180 },
+        { frame: 540, zoom: 1.44, focusX: 550, focusY: 1180 },
+      ],
       actors: [
         {
           id: "lead",
@@ -170,7 +183,17 @@ export function compileManifestEntry(entry: ManifestEntry): EpisodeConfig {
       durationInFrames: 540,
       fps: 30,
       bgmTrack: entry.bgm,
-      bgmVolume: entry.slot === "PM" ? 0.25 : 0.3,
+      bgmVolume: entry.slot === "PM" ? 0.3 : 0.35,
+      camera: [
+        { frame: 0, zoom: 1.42, focusX: 540, focusY: 1340 },
+        { frame: 45, zoom: 1.22, focusX: 540, focusY: 1320 },
+        { frame: 150, zoom: 1.34, focusX: 540, focusY: 1360, shakeAmp: 20 },
+        { frame: 195, zoom: 1.22, focusX: 540, focusY: 1320 },
+        { frame: 330, zoom: 1.34, focusX: 540, focusY: 1360, shakeAmp: 20 },
+        { frame: 375, zoom: 1.22, focusX: 540, focusY: 1300 },
+        { frame: 455, zoom: 1.42, focusX: 540, focusY: 1280 },
+        { frame: 540, zoom: 1.42, focusX: 540, focusY: 1280 },
+      ],
       actors: [
         {
           id: "lead",
@@ -289,7 +312,17 @@ export function compileManifestEntry(entry: ManifestEntry): EpisodeConfig {
       durationInFrames: 540,
       fps: 30,
       bgmTrack: entry.bgm,
-      bgmVolume: entry.slot === "PM" ? 0.24 : 0.3,
+      bgmVolume: entry.slot === "PM" ? 0.3 : 0.35,
+      camera: [
+        { frame: 0, zoom: 1.42, focusX: 520, focusY: 1260 },
+        { frame: 45, zoom: 1.22, focusX: 540, focusY: 1260 },
+        { frame: 126, zoom: 1.36, focusX: 660, focusY: 1360, shakeAmp: 20 },
+        { frame: 175, zoom: 1.22, focusX: 540, focusY: 1260 },
+        { frame: 368, zoom: 1.36, focusX: 740, focusY: 1360, shakeAmp: 20 },
+        { frame: 415, zoom: 1.28, focusX: 540, focusY: 1300 },
+        { frame: 470, zoom: 1.5, focusX: 540, focusY: 1320 },
+        { frame: 540, zoom: 1.5, focusX: 540, focusY: 1320 },
+      ],
       actors: [
         {
           id: "lead",
@@ -376,7 +409,17 @@ export function compileManifestEntry(entry: ManifestEntry): EpisodeConfig {
     durationInFrames: 540,
     fps: 30,
     bgmTrack: entry.bgm,
-    bgmVolume: entry.slot === "PM" ? 0.25 : 0.3,
+    bgmVolume: entry.slot === "PM" ? 0.3 : 0.35,
+    camera: [
+      { frame: 0, zoom: 1.4, focusX: 540, focusY: 1340 },
+      { frame: 45, zoom: 1.22, focusX: 540, focusY: 1320 },
+      { frame: 130, zoom: 1.36, focusX: 340, focusY: 1360, shakeAmp: 20 },
+      { frame: 175, zoom: 1.22, focusX: 540, focusY: 1320 },
+      { frame: 326, zoom: 1.36, focusX: 700, focusY: 1360, shakeAmp: 20 },
+      { frame: 375, zoom: 1.22, focusX: 540, focusY: 1320 },
+      { frame: 444, zoom: 1.44, focusX: 540, focusY: 1260, shakeAmp: 14 },
+      { frame: 540, zoom: 1.44, focusX: 540, focusY: 1280 },
+    ],
     actors: [
       {
         id: "lead",

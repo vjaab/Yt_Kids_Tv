@@ -2,9 +2,10 @@ name: Daily Kids Shorts Generator (2x/Day)
 
 on:
   schedule:
-    # Twice daily: 02:00 UTC (Morning slot) and 14:00 UTC (Evening slot)
-    - cron: "0 2 * * *"
-    - cron: "0 14 * * *"
+    # Channel warm-up cadence: 1x/day at 13:00 UTC (18:30 IST / 08:00 EST prime family window).
+    # Uncomment the second cron line below to scale back up to 2x/day once views stabilize!
+    - cron: "0 13 * * *"
+    # - cron: "0 2 * * *"
   workflow_dispatch:
     inputs:
       count:

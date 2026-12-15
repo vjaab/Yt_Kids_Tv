@@ -8,6 +8,11 @@ import {
   ManifestEntry,
   compileManifestEntry,
 } from "./engine/generateEpisode";
+import {
+  BalloonCountShort,
+  ColorMixShort,
+  MysteryDoorsShort,
+} from "./episodes/ViralFormats";
 
 const CatalogEpisodeWrapper: React.FC<{ config: EpisodeConfig }> = ({
   config,
@@ -15,7 +20,18 @@ const CatalogEpisodeWrapper: React.FC<{ config: EpisodeConfig }> = ({
 
 const ScheduledEpisodeWrapper: React.FC<{ entry: ManifestEntry }> = ({
   entry,
-}) => <EpisodePlayer config={compileManifestEntry(entry)} />;
+}) => {
+  if (entry.archetype === "mystery-doors") {
+    return <MysteryDoorsShort entry={entry} />;
+  }
+  if (entry.archetype === "color-mix") {
+    return <ColorMixShort entry={entry} />;
+  }
+  if (entry.archetype === "balloon-count") {
+    return <BalloonCountShort entry={entry} />;
+  }
+  return <EpisodePlayer config={compileManifestEntry(entry)} />;
+};
 
 const DEFAULT_SCHEDULED_ENTRY: ManifestEntry = {
   id: "Y1D001AM",

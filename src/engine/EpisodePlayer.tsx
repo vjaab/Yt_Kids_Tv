@@ -44,6 +44,7 @@ import {
 } from "../props/WorldProps";
 import {
   ActorKeyframe,
+  CameraKeyframe,
   EpisodeConfig,
   PropKeyframe,
   PropTrack,
@@ -180,10 +181,42 @@ function sampleProp(keyframes: PropKeyframe[], frame: number) {
   return { x, y, rotation, scale, visible };
 }
 
+function sampleCamera(keyframes: CameraKeyframe[] | undefined, frame: number) {
+  // Default framing zooms slightly into the lower-center action so characters fill the 9:16 mobile screen!
+  if (!keyframes || keyframes.length === 0) {
+    return { zoom: 1.24, focusX: 540, focusY: 1260, shakeX: 0, shakeY: 0 };
+  }
+  let prev = keyframes[0];
+  let next = keyframes[keyframes.length - 1];
+  for (let i = 0; i < keyframes.length; i++) {
+    if (keyframes[i].frame <= frame) {
+      prev = keyframes[i];
+      next = keyframes[Math.min(i + 1, keyframes.length - 1)];
+    } else {
+      break;
+    }
+  }
+  const span = Math.max(1, next.frame - prev.frame);
+  const rawT =
+    next.frame === prev.frame
+      ? 1
+      : Math.max(0, Math.min(1, (frame - prev.frame) / span));
+  const t = Easing.inOut(Easing.cubic)(rawT);
+
+  const zoom = interpolate(t, [0, 1], [prev.zoom, next.zoom]);
+  const focusX = interpolate(t, [0, 1], [prev.focusX, next.focusX]);
+  const focusY = interpolate(t, [0, 1], [prev.focusY, next.focusY]);
+  const amp = prev.shakeAmp ? prev.shakeAmp * (1 - rawT) : 0;
+  const shakeX = amp ? Math.sin(frame * 2.9) * amp : 0;
+  const shakeY = amp ? Math.cos(frame * 3.7) * amp : 0;
+  return { zoom, focusX, focusY, shakeX, shakeY };
+}
+
 export const EpisodePlayer: React.FC<{ config: EpisodeConfig }> = ({
   config,
 }) => {
   const frame = useCurrentFrame();
+  const cam = sampleCamera(config.camera, frame);
 
   const renderProp = (track: PropTrack) => {
     const p = sampleProp(track.keyframes, frame);
@@ -318,13 +351,16 @@ export const EpisodePlayer: React.FC<{ config: EpisodeConfig }> = ({
         </Sequence>
       ))}
 
-      {/* 9:16 Vector Stage */}
+      {/* 9:16 Vector Stage with Dynamic Virtual Camera (Zoom + Focus + Shake) */}
       <svg
         viewBox="0 0 1080 1920"
         width="100%"
         height="100%"
         xmlns="http://www.w3.org/2000/svg"
       >
+        <g
+          transform={`translate(${540 + cam.shakeX}, ${960 + cam.shakeY}) scale(${cam.zoom}) translate(${-cam.focusX}, ${-cam.focusY})`}
+        >
         {config.theme === "kitchen" && <KitchenBackground frame={frame} />}
         {config.theme === "meadow" && <MeadowBackground frame={frame} />}
         {config.theme === "snow" && <SnowBackground frame={frame} />}
@@ -459,6 +495,7 @@ export const EpisodePlayer: React.FC<{ config: EpisodeConfig }> = ({
             <FloatingHearts key={idx} x={fx.x} y={fx.y} progress={progress} />
           );
         })}
+        </g>
       </svg>
     </AbsoluteFill>
   );
