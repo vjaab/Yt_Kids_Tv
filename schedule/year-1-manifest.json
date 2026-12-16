@@ -254,7 +254,12 @@
     "bgm": "bgm-playful",
     "targetProp": "giftBox",
     "seed": 390,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-006/Y1D006PM.mp4",
+    "youtubeVideoId": "P9Vm0ArkDIM",
+    "youtubeUrl": "https://youtube.com/shorts/P9Vm0ArkDIM",
+    "fileSha256": "6d6ffbfbb9814ae7fd6f3dd9784d8172423a45573b451ab32d1b231fb20fefd1",
+    "uploadedAt": "2026-12-16T21:34:19.533Z"
   },
   {
     "id": "Y1D007AM",

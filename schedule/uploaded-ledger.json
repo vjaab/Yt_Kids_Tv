@@ -61,6 +61,13 @@
       "title": "Mochi Panda & Pipo Penguin vs Stuck Cookie Jar! 🐾✨ #006AM #Shorts",
       "fileSha256": "f5624e7edb24ecef8e789326d61ca7d998737ee705b962062d0d60dfceca8b52",
       "uploadedAt": "2026-12-15T11:06:08.849Z"
+    },
+    "Y1D006PM": {
+      "videoId": "P9Vm0ArkDIM",
+      "url": "https://youtube.com/shorts/P9Vm0ArkDIM",
+      "title": "Don't Drop the Surprise Box 🎁! Baby Penguin & Cute Puppy Teamwork 😂 #Shorts",
+      "fileSha256": "6d6ffbfbb9814ae7fd6f3dd9784d8172423a45573b451ab32d1b231fb20fefd1",
+      "uploadedAt": "2026-12-16T21:34:19.533Z"
     }
   },
   "byTitle": {
@@ -72,7 +79,8 @@
     "mochi panda vs giant cookie! 🐾✨ #004pm #shorts": "Y1D004PM",
     "boba puppy & lulu bunny vs cheeky butterfly! 🐾✨ #005am #shorts": "Y1D005AM",
     "boba puppy vs floating balloon! 🐾✨ #005pm #shorts": "Y1D005PM",
-    "mochi panda & pipo penguin vs stuck cookie jar! 🐾✨ #006am #shorts": "Y1D006AM"
+    "mochi panda & pipo penguin vs stuck cookie jar! 🐾✨ #006am #shorts": "Y1D006AM",
+    "don't drop the surprise box 🎁! baby penguin & cute puppy teamwork 😂 #shorts": "Y1D006PM"
   },
   "byFileSha256": {
     "a8ee7a0b25cfd7f7843cf95a5349b091cd73de34671b40d1b50311d6021ae5a9": "Y1D002PM",
@@ -82,6 +90,7 @@
     "300177589479ccdd3d6d4e7c010568605fc6642fb2903c67980510fbfc061390": "Y1D004PM",
     "d99da4b806755bad22879fb0069141bb039b45c0a4c2ebee7136c19f52ac2060": "Y1D005AM",
     "fb6065fbf6406fd868afd12056689bb9df708b31216b342923c4a470acbd3c03": "Y1D005PM",
-    "f5624e7edb24ecef8e789326d61ca7d998737ee705b962062d0d60dfceca8b52": "Y1D006AM"
+    "f5624e7edb24ecef8e789326d61ca7d998737ee705b962062d0d60dfceca8b52": "Y1D006AM",
+    "6d6ffbfbb9814ae7fd6f3dd9784d8172423a45573b451ab32d1b231fb20fefd1": "Y1D006PM"
   }
 }
