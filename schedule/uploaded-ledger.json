@@ -68,6 +68,13 @@
       "title": "Don't Drop the Surprise Box 🎁! Baby Penguin & Cute Puppy Teamwork 😂 #Shorts",
       "fileSha256": "6d6ffbfbb9814ae7fd6f3dd9784d8172423a45573b451ab32d1b231fb20fefd1",
       "uploadedAt": "2026-12-16T21:34:19.533Z"
+    },
+    "Y1D007AM": {
+      "videoId": "WRCAQCUz28U",
+      "url": "https://youtube.com/shorts/WRCAQCUz28U",
+      "title": "Wait Until Baby Penguin Sits Still! Bouncy Balloons 🎈 Landing ✨ #Shorts",
+      "fileSha256": "d648ba17381e14284bbf2032d2e08b0c3aa98eae2e89df90adffc03a2f152707",
+      "uploadedAt": "2026-12-17T18:15:29.271Z"
     }
   },
   "byTitle": {
@@ -80,7 +87,8 @@
     "boba puppy & lulu bunny vs cheeky butterfly! 🐾✨ #005am #shorts": "Y1D005AM",
     "boba puppy vs floating balloon! 🐾✨ #005pm #shorts": "Y1D005PM",
     "mochi panda & pipo penguin vs stuck cookie jar! 🐾✨ #006am #shorts": "Y1D006AM",
-    "don't drop the surprise box 🎁! baby penguin & cute puppy teamwork 😂 #shorts": "Y1D006PM"
+    "don't drop the surprise box 🎁! baby penguin & cute puppy teamwork 😂 #shorts": "Y1D006PM",
+    "wait until baby penguin sits still! bouncy balloons 🎈 landing ✨ #shorts": "Y1D007AM"
   },
   "byFileSha256": {
     "a8ee7a0b25cfd7f7843cf95a5349b091cd73de34671b40d1b50311d6021ae5a9": "Y1D002PM",
@@ -91,6 +99,7 @@
     "d99da4b806755bad22879fb0069141bb039b45c0a4c2ebee7136c19f52ac2060": "Y1D005AM",
     "fb6065fbf6406fd868afd12056689bb9df708b31216b342923c4a470acbd3c03": "Y1D005PM",
     "f5624e7edb24ecef8e789326d61ca7d998737ee705b962062d0d60dfceca8b52": "Y1D006AM",
-    "6d6ffbfbb9814ae7fd6f3dd9784d8172423a45573b451ab32d1b231fb20fefd1": "Y1D006PM"
+    "6d6ffbfbb9814ae7fd6f3dd9784d8172423a45573b451ab32d1b231fb20fefd1": "Y1D006PM",
+    "d648ba17381e14284bbf2032d2e08b0c3aa98eae2e89df90adffc03a2f152707": "Y1D007AM"
   }
 }

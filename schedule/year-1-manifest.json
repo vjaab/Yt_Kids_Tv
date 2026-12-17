@@ -276,7 +276,12 @@
     "bgm": "bgm-loop",
     "targetProp": "balloon",
     "seed": 438,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-007/Y1D007AM.mp4",
+    "youtubeVideoId": "WRCAQCUz28U",
+    "youtubeUrl": "https://youtube.com/shorts/WRCAQCUz28U",
+    "fileSha256": "d648ba17381e14284bbf2032d2e08b0c3aa98eae2e89df90adffc03a2f152707",
+    "uploadedAt": "2026-12-17T18:15:29.271Z"
   },
   {
     "id": "Y1D007PM",
