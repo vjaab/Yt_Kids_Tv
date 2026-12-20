@@ -343,7 +343,12 @@
     "bgm": "bgm-lullaby",
     "targetProp": "star",
     "seed": 520,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-008/Y1D008PM.mp4",
+    "youtubeVideoId": "Lw7aOcDV-XI",
+    "youtubeUrl": "https://youtube.com/shorts/Lw7aOcDV-XI",
+    "fileSha256": "db70269f627dcba54ac794c5792d1243cbc2ec276e0fef5bfb5403ba92d649a3",
+    "uploadedAt": "2026-12-20T17:38:48.137Z"
   },
   {
     "id": "Y1D009AM",
