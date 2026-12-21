@@ -365,7 +365,12 @@
     "bgm": "bgm-playful",
     "targetProp": "balloon",
     "seed": 568,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-009/Y1D009AM.mp4",
+    "youtubeVideoId": "e4L9eFD_wBo",
+    "youtubeUrl": "https://youtube.com/shorts/e4L9eFD_wBo",
+    "fileSha256": "1734031c18b76f30993964d33bb8fa910f2d3824820a0e1d05ac9a5f93755191",
+    "uploadedAt": "2026-12-21T21:30:49.059Z"
   },
   {
     "id": "Y1D009PM",
