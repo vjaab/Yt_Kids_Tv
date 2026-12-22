@@ -388,7 +388,12 @@
     "bgm": "bgm-playful",
     "targetProp": "cookie",
     "seed": 585,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-009/Y1D009PM.mp4",
+    "youtubeVideoId": "qlIMY2v6EUo",
+    "youtubeUrl": "https://youtube.com/shorts/qlIMY2v6EUo",
+    "fileSha256": "0a2b35999f8bd951278f6b99262f9edddd7571b687696e292555a8fe11dd166e",
+    "uploadedAt": "2026-12-22T19:51:12.110Z"
   },
   {
     "id": "Y1D010AM",
