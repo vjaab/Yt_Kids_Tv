@@ -411,7 +411,12 @@
     "bgm": "bgm-loop",
     "targetProp": "donut",
     "seed": 633,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-010/Y1D010AM.mp4",
+    "youtubeVideoId": "FobZ4vI5uAQ",
+    "youtubeUrl": "https://youtube.com/shorts/FobZ4vI5uAQ",
+    "fileSha256": "4414877945e8ac27bbb4b8489b017f2b3e5891a541d3dedfdd2c543fef872cc1",
+    "uploadedAt": "2026-12-23T19:29:48.528Z"
   },
   {
     "id": "Y1D010PM",
