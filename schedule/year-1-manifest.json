@@ -433,7 +433,12 @@
     "bgm": "bgm-loop",
     "targetProp": "star",
     "seed": 650,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-010/Y1D010PM.mp4",
+    "youtubeVideoId": "kchC4l72wMs",
+    "youtubeUrl": "https://youtube.com/shorts/kchC4l72wMs",
+    "fileSha256": "10940297e98744526c19a49add5c82d2270b173940ee51ff2b803e56f3da8189",
+    "uploadedAt": "2026-12-24T19:26:37.325Z"
   },
   {
     "id": "Y1D011AM",

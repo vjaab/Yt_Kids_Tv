@@ -117,6 +117,13 @@
       "title": "Baby Penguin & Little Bunny Build a Giant Rainbow Donut 🍩 Tower! 🎉 #Shorts",
       "fileSha256": "4414877945e8ac27bbb4b8489b017f2b3e5891a541d3dedfdd2c543fef872cc1",
       "uploadedAt": "2026-12-23T19:29:48.528Z"
+    },
+    "Y1D010PM": {
+      "videoId": "kchC4l72wMs",
+      "url": "https://youtube.com/shorts/kchC4l72wMs",
+      "title": "Baby Panda Chases a Cheeky Magic Star ⭐! 😂 #Shorts",
+      "fileSha256": "10940297e98744526c19a49add5c82d2270b173940ee51ff2b803e56f3da8189",
+      "uploadedAt": "2026-12-24T19:26:37.325Z"
     }
   },
   "byTitle": {
@@ -136,7 +143,8 @@
     "red + yellow = magic color surprise! 🎨✨ #shorts": "Y1D008PM",
     "can baby penguin pop all 5 rainbow balloons? 🎈😮 #shorts": "Y1D009AM",
     "funny baby panda tries everything for giant cookie 🍪 😂 #shorts": "Y1D009PM",
-    "baby penguin & little bunny build a giant rainbow donut 🍩 tower! 🎉 #shorts": "Y1D010AM"
+    "baby penguin & little bunny build a giant rainbow donut 🍩 tower! 🎉 #shorts": "Y1D010AM",
+    "baby panda chases a cheeky magic star ⭐! 😂 #shorts": "Y1D010PM"
   },
   "byFileSha256": {
     "a8ee7a0b25cfd7f7843cf95a5349b091cd73de34671b40d1b50311d6021ae5a9": "Y1D002PM",
@@ -154,6 +162,7 @@
     "db70269f627dcba54ac794c5792d1243cbc2ec276e0fef5bfb5403ba92d649a3": "Y1D008PM",
     "1734031c18b76f30993964d33bb8fa910f2d3824820a0e1d05ac9a5f93755191": "Y1D009AM",
     "0a2b35999f8bd951278f6b99262f9edddd7571b687696e292555a8fe11dd166e": "Y1D009PM",
-    "4414877945e8ac27bbb4b8489b017f2b3e5891a541d3dedfdd2c543fef872cc1": "Y1D010AM"
+    "4414877945e8ac27bbb4b8489b017f2b3e5891a541d3dedfdd2c543fef872cc1": "Y1D010AM",
+    "10940297e98744526c19a49add5c82d2270b173940ee51ff2b803e56f3da8189": "Y1D010PM"
   }
 }
