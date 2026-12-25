@@ -124,6 +124,13 @@
       "title": "Baby Panda Chases a Cheeky Magic Star ⭐! 😂 #Shorts",
       "fileSha256": "10940297e98744526c19a49add5c82d2270b173940ee51ff2b803e56f3da8189",
       "uploadedAt": "2026-12-24T19:26:37.325Z"
+    },
+    "Y1D011AM": {
+      "videoId": "XTV1m3tJuYk",
+      "url": "https://youtube.com/shorts/XTV1m3tJuYk",
+      "title": "Who Can Open the Stuck Cookie Jar 🍪? Cute Puppy & Little Bunny 💪 #Shorts",
+      "fileSha256": "789a6dbfd9547ffc5d5d5f2ec857479223713d1aae47cff089e028106c1f976d",
+      "uploadedAt": "2026-12-25T19:14:34.009Z"
     }
   },
   "byTitle": {
@@ -144,7 +151,8 @@
     "can baby penguin pop all 5 rainbow balloons? 🎈😮 #shorts": "Y1D009AM",
     "funny baby panda tries everything for giant cookie 🍪 😂 #shorts": "Y1D009PM",
     "baby penguin & little bunny build a giant rainbow donut 🍩 tower! 🎉 #shorts": "Y1D010AM",
-    "baby panda chases a cheeky magic star ⭐! 😂 #shorts": "Y1D010PM"
+    "baby panda chases a cheeky magic star ⭐! 😂 #shorts": "Y1D010PM",
+    "who can open the stuck cookie jar 🍪? cute puppy & little bunny 💪 #shorts": "Y1D011AM"
   },
   "byFileSha256": {
     "a8ee7a0b25cfd7f7843cf95a5349b091cd73de34671b40d1b50311d6021ae5a9": "Y1D002PM",
@@ -163,6 +171,7 @@
     "1734031c18b76f30993964d33bb8fa910f2d3824820a0e1d05ac9a5f93755191": "Y1D009AM",
     "0a2b35999f8bd951278f6b99262f9edddd7571b687696e292555a8fe11dd166e": "Y1D009PM",
     "4414877945e8ac27bbb4b8489b017f2b3e5891a541d3dedfdd2c543fef872cc1": "Y1D010AM",
-    "10940297e98744526c19a49add5c82d2270b173940ee51ff2b803e56f3da8189": "Y1D010PM"
+    "10940297e98744526c19a49add5c82d2270b173940ee51ff2b803e56f3da8189": "Y1D010PM",
+    "789a6dbfd9547ffc5d5d5f2ec857479223713d1aae47cff089e028106c1f976d": "Y1D011AM"
   }
 }

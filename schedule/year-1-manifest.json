@@ -456,7 +456,12 @@
     "bgm": "bgm-happy",
     "targetProp": "cookieJar",
     "seed": 698,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-011/Y1D011AM.mp4",
+    "youtubeVideoId": "XTV1m3tJuYk",
+    "youtubeUrl": "https://youtube.com/shorts/XTV1m3tJuYk",
+    "fileSha256": "789a6dbfd9547ffc5d5d5f2ec857479223713d1aae47cff089e028106c1f976d",
+    "uploadedAt": "2026-12-25T19:14:34.009Z"
   },
   {
     "id": "Y1D011PM",
