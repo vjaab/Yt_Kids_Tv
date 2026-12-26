@@ -478,7 +478,12 @@
     "bgm": "bgm-lullaby",
     "targetProp": "cupcake",
     "seed": 715,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-011/Y1D011PM.mp4",
+    "youtubeVideoId": "SPos5HdY-8o",
+    "youtubeUrl": "https://youtube.com/shorts/SPos5HdY-8o",
+    "fileSha256": "16af6bdee88da38728488c72bcdf8c0d529f36128a0b3394c48a3e72bed3b4d5",
+    "uploadedAt": "2026-12-26T17:57:10.959Z"
   },
   {
     "id": "Y1D012AM",
