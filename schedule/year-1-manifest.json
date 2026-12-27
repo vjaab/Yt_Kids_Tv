@@ -500,7 +500,12 @@
     "bgm": "bgm-playful",
     "targetProp": "cupcake",
     "seed": 763,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-012/Y1D012AM.mp4",
+    "youtubeVideoId": "ZaoOCSM82ko",
+    "youtubeUrl": "https://youtube.com/shorts/ZaoOCSM82ko",
+    "fileSha256": "9a97a8e5e506f92f6fde08e128f5782bcbdda73d70c0886918abd0d54f321611",
+    "uploadedAt": "2026-12-27T18:23:26.360Z"
   },
   {
     "id": "Y1D012PM",
