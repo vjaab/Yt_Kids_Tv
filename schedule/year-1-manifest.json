@@ -522,7 +522,12 @@
     "bgm": "bgm-playful",
     "targetProp": "balloon",
     "seed": 780,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-012/Y1D012PM.mp4",
+    "youtubeVideoId": "tBkTRfz2ZFc",
+    "youtubeUrl": "https://youtube.com/shorts/tBkTRfz2ZFc",
+    "fileSha256": "e69a65f5283f8f7058614d2c9105d8499bac5e8b8e52860d25d3fd434f11ae61",
+    "uploadedAt": "2026-12-28T23:14:20.437Z"
   },
   {
     "id": "Y1D013AM",
