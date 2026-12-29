@@ -544,7 +544,12 @@
     "bgm": "bgm-loop",
     "targetProp": "giftBox",
     "seed": 828,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-013/Y1D013AM.mp4",
+    "youtubeVideoId": "uPVc9pNj4eA",
+    "youtubeUrl": "https://youtube.com/shorts/uPVc9pNj4eA",
+    "fileSha256": "1f3895ccd8c4efe2dc592d37df658ca647522b6a15e81c2047310f591b15a34a",
+    "uploadedAt": "2026-12-29T20:40:05.813Z"
   },
   {
     "id": "Y1D013PM",
