@@ -589,7 +589,12 @@
     "bgm": "bgm-happy",
     "targetProp": "butterfly",
     "seed": 893,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-014/Y1D014AM.mp4",
+    "youtubeVideoId": "AsfwUohFBXY",
+    "youtubeUrl": "https://youtube.com/shorts/AsfwUohFBXY",
+    "fileSha256": "9b09507fa1aa0d1fad092ca6e0bdc0915d0d0a54f3914dc8af7d13de49ed29f2",
+    "uploadedAt": "2026-12-31T20:27:31.574Z"
   },
   {
     "id": "Y1D014PM",
