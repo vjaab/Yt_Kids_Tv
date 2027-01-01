@@ -612,7 +612,12 @@
     "bgm": "bgm-lullaby",
     "targetProp": "cookieJar",
     "seed": 910,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-014/Y1D014PM.mp4",
+    "youtubeVideoId": "seAqmkYgq4E",
+    "youtubeUrl": "https://youtube.com/shorts/seAqmkYgq4E",
+    "fileSha256": "23f703258533223fb97d089be10042deaa85c5106f9d4c573e88c16985e93dd3",
+    "uploadedAt": "2027-01-01T20:43:13.793Z"
   },
   {
     "id": "Y1D015AM",
