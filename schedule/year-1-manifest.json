@@ -634,7 +634,12 @@
     "bgm": "bgm-playful",
     "targetProp": "donut",
     "seed": 958,
-    "status": "pending"
+    "status": "rendered",
+    "outputPath": "out/day-015/Y1D015AM.mp4",
+    "youtubeVideoId": "R0F5-832Sek",
+    "youtubeUrl": "https://youtube.com/shorts/R0F5-832Sek",
+    "fileSha256": "cddda8e97711e5ff82f5e47552a1c742b60536dbf2ff7027ae8c804119b191fb",
+    "uploadedAt": "2027-01-02T18:53:43.697Z"
   },
   {
     "id": "Y1D015PM",
